@@ -1,0 +1,5 @@
+carrier_id,connection_id,flight_date,price,currency_code,plane_type_id,seats_max,seats_occupied
+AI,1001,2026-06-10,5500.000,INR,A320,180,120
+AI,1002,2026-06-11,6200.000,INR,A321,180,150
+6E,2001,2026-06-10,3200.000,INR,A320,180,95
+EK,3001,2026-06-15,25000.000,AED,B777,350,250

@@ -1,0 +1,5 @@
+carrier_id,connection_id,airport_from_id,airport_to_id,departure_time,arrival_time,distance,distance_unit
+AI,1001,HYD,DEL,08:00:00,10:15:00,1250.0000,KM
+AI,1002,DEL,BOM,12:00:00,14:00:00,1150.0000,KM
+6E,2001,HYD,BLR,09:30:00,10:45:00,570.0000,KM
+EK,3001,HYD,DXB,04:00:00,06:30:00,2530.0000,KM

@@ -1,0 +1,5 @@
+customer_id,first_name,last_name,title,street,postal_code,city,country_code,phone_number,email_address
+C00001,Karthik,Kummari,Mr,Manikonda,500089,Hyderabad,IND,+919999111111,karthik@gmail.com
+C00002,Rahul,Sharma,Mr,Kukatpally,500072,Hyderabad,IND,+919888222222,rahul@gmail.com
+C00003,Priya,Reddy,Ms,Madhapur,500081,Hyderabad,IND,+919777333333,priya@gmail.com
+C00004,Sneha,Patel,Ms,Hitech City,500084,Hyderabad,IND,+919666444444,sneha@gmail.com

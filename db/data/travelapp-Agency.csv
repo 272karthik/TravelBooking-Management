@@ -1,0 +1,4 @@
+agency_id,name,street,postal_code,city,country_code,phone_number,email_address,web_address,mime_type,filename
+A00001,Sky Travels,MG Road,500081,Hyderabad,IND,+919876543210,info@skytravels.com,www.skytravels.com,,
+A00002,Global Tours,Banjara Hills,500034,Hyderabad,IND,+919812345678,contact@globaltours.com,www.globaltours.com,,
+A00003,Holiday Hub,Gachibowli,500032,Hyderabad,IND,+919998887777,support@holidayhub.com,www.holidayhub.com,,
